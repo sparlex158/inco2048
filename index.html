@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inco mini-game - 2048</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <img src="inco.png" alt="inco" class="logo-image">
+        </div>
+        <div class="title">2048</div>
+    </div>
+
+    <div class="game-container">
+        <div class="score-container">
+            <div class="score">
+                <div>Max: <span id="score">0</span></div>
+            </div>
+            <div class="score">
+                <div>Best: <span id="best-score">0</span></div>
+            </div>
+        </div>
+
+        <div class="game-board" id="game-board">
+            <!-- Tiles will be added via JavaScript -->
+        </div>
+
+        <div class="controls">
+            <button class="restart-btn" onclick="restartGame()">New Game</button>
+            <div class="instructions">
+                <h3>How to Play:</h3>
+                <p> <strong>Goal:</strong> Get the number 2048!</p>
+                <p> <strong>Controls:</strong> Arrow keys (↑↓←→)</p>
+                <p> <strong>Mobile:</strong> Swipe with your finger</p>
+                <p> <strong>Rules:</strong> Combine same numbers (2+2=4, 4+4=8...)</p>
+            </div>
+            <div class="keyboard-hint">
+                <div class="key">↑</div>
+                <div class="keys-row">
+                    <div class="key">←</div>
+                    <div class="key">↓</div>
+                    <div class="key">→</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-over hidden" id="game-over">
+        <div class="game-over-content">
+            <h2 id="game-over-title">Game Over!</h2>
+            <p id="game-over-message">You scored <span id="final-score">0</span> points!</p>
+            <button onclick="restartGame()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
